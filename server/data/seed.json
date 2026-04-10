@@ -1,0 +1,210 @@
+{
+  "reports": [
+    {
+      "id": "rpt-001",
+      "latitude": 28.6139,
+      "longitude": 77.2090,
+      "imageURL": "",
+      "severity": "high",
+      "description": "Large garbage pile near Connaught Place, blocking the sidewalk. Includes plastic waste and food containers.",
+      "status": "reported",
+      "createdAt": "2026-04-08T08:30:00Z",
+      "createdBy": "usr-001",
+      "claimedBy": null,
+      "claimedAt": null,
+      "completedAt": null
+    },
+    {
+      "id": "rpt-002",
+      "latitude": 19.0760,
+      "longitude": 72.8777,
+      "imageURL": "",
+      "severity": "medium",
+      "description": "Overflowing waste bins near Marine Drive promenade. Needs immediate attention before evening crowds.",
+      "status": "in-progress",
+      "createdAt": "2026-04-07T14:15:00Z",
+      "createdBy": "usr-002",
+      "claimedBy": "usr-003",
+      "claimedAt": "2026-04-07T16:00:00Z",
+      "completedAt": null
+    },
+    {
+      "id": "rpt-003",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "imageURL": "",
+      "severity": "low",
+      "description": "Small litter accumulation near Cubbon Park entrance. Mostly paper and light plastic.",
+      "status": "cleaned",
+      "createdAt": "2026-04-06T10:00:00Z",
+      "createdBy": "usr-003",
+      "claimedBy": "usr-001",
+      "claimedAt": "2026-04-06T12:30:00Z",
+      "completedAt": "2026-04-06T15:00:00Z"
+    },
+    {
+      "id": "rpt-004",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "imageURL": "",
+      "severity": "high",
+      "description": "Construction debris dumped near Victoria Memorial gardens. Hazardous materials visible.",
+      "status": "reported",
+      "createdAt": "2026-04-09T09:45:00Z",
+      "createdBy": "usr-004",
+      "claimedBy": null,
+      "claimedAt": null,
+      "completedAt": null
+    },
+    {
+      "id": "rpt-005",
+      "latitude": 17.3850,
+      "longitude": 78.4867,
+      "imageURL": "",
+      "severity": "medium",
+      "description": "Illegal dumping spot near Hussain Sagar lake. Mix of household waste and plastic bags.",
+      "status": "reported",
+      "createdAt": "2026-04-09T17:20:00Z",
+      "createdBy": "usr-002",
+      "claimedBy": null,
+      "claimedAt": null,
+      "completedAt": null
+    },
+    {
+      "id": "rpt-006",
+      "latitude": 26.9124,
+      "longitude": 75.7873,
+      "imageURL": "",
+      "severity": "low",
+      "description": "Scattered waste near Hawa Mahal tourist area. Mostly bottles and snack wrappers.",
+      "status": "in-progress",
+      "createdAt": "2026-04-08T11:00:00Z",
+      "createdBy": "usr-005",
+      "claimedBy": "usr-002",
+      "claimedAt": "2026-04-08T13:00:00Z",
+      "completedAt": null
+    },
+    {
+      "id": "rpt-007",
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "imageURL": "",
+      "severity": "high",
+      "description": "Major waste accumulation on Marina Beach. Urgent cleanup needed before monsoon season.",
+      "status": "reported",
+      "createdAt": "2026-04-10T06:00:00Z",
+      "createdBy": "usr-001",
+      "claimedBy": null,
+      "claimedAt": null,
+      "completedAt": null
+    },
+    {
+      "id": "rpt-008",
+      "latitude": 28.5355,
+      "longitude": 77.3910,
+      "imageURL": "",
+      "severity": "medium",
+      "description": "Waste dumped near Noida Sector 18 market. Food waste attracting stray animals.",
+      "status": "cleaned",
+      "createdAt": "2026-04-05T08:00:00Z",
+      "createdBy": "usr-003",
+      "claimedBy": "usr-004",
+      "claimedAt": "2026-04-05T10:00:00Z",
+      "completedAt": "2026-04-05T14:00:00Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-001",
+      "name": "Arjun Patel",
+      "email": "arjun@cleancity.app",
+      "avatar": "🧑‍💻",
+      "points": 120,
+      "reportsCount": 4,
+      "cleanupsCount": 2,
+      "badges": ["first-report", "scout", "first-cleanup"]
+    },
+    {
+      "id": "usr-002",
+      "name": "Priya Sharma",
+      "email": "priya@cleancity.app",
+      "avatar": "👩‍🔬",
+      "points": 85,
+      "reportsCount": 3,
+      "cleanupsCount": 1,
+      "badges": ["first-report", "first-cleanup"]
+    },
+    {
+      "id": "usr-003",
+      "name": "Rahul Verma",
+      "email": "rahul@cleancity.app",
+      "avatar": "🧹",
+      "points": 210,
+      "reportsCount": 2,
+      "cleanupsCount": 5,
+      "badges": ["first-report", "first-cleanup", "city-hero"]
+    },
+    {
+      "id": "usr-004",
+      "name": "Sneha Gupta",
+      "email": "sneha@cleancity.app",
+      "avatar": "🌿",
+      "points": 55,
+      "reportsCount": 1,
+      "cleanupsCount": 1,
+      "badges": ["first-report", "first-cleanup"]
+    },
+    {
+      "id": "usr-005",
+      "name": "Vikram Singh",
+      "email": "vikram@cleancity.app",
+      "avatar": "💪",
+      "points": 30,
+      "reportsCount": 1,
+      "cleanupsCount": 0,
+      "badges": ["first-report"]
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-001",
+      "type": "report",
+      "reportId": "rpt-007",
+      "userId": "usr-001",
+      "message": "Arjun Patel reported a high severity spot at Marina Beach",
+      "timestamp": "2026-04-10T06:00:00Z"
+    },
+    {
+      "id": "act-002",
+      "type": "claim",
+      "reportId": "rpt-006",
+      "userId": "usr-002",
+      "message": "Priya Sharma claimed cleanup near Hawa Mahal",
+      "timestamp": "2026-04-08T13:00:00Z"
+    },
+    {
+      "id": "act-003",
+      "type": "complete",
+      "reportId": "rpt-008",
+      "userId": "usr-004",
+      "message": "Sneha Gupta completed cleanup at Noida Sector 18",
+      "timestamp": "2026-04-05T14:00:00Z"
+    },
+    {
+      "id": "act-004",
+      "type": "report",
+      "reportId": "rpt-005",
+      "userId": "usr-002",
+      "message": "Priya Sharma reported a medium severity spot near Hussain Sagar",
+      "timestamp": "2026-04-09T17:20:00Z"
+    },
+    {
+      "id": "act-005",
+      "type": "complete",
+      "reportId": "rpt-003",
+      "userId": "usr-001",
+      "message": "Arjun Patel completed cleanup at Cubbon Park",
+      "timestamp": "2026-04-06T15:00:00Z"
+    }
+  ]
+}

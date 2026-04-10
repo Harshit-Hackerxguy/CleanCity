@@ -1,0 +1,36 @@
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-lg);
+}
+
+.chart-card {
+  padding: var(--space-xl);
+}
+
+.chart-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-lg);
+}
+
+.chart-container {
+  position: relative;
+}
+
+.chart-container.donut {
+  height: 280px;
+}
+
+.chart-container.bar {
+  height: 280px;
+}
+
+@media (max-width: 768px) {
+  .chart-container.donut,
+  .chart-container.bar {
+    height: 240px;
+  }
+}
