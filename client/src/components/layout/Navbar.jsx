@@ -1,10 +1,10 @@
 import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { HiMap, HiChartBar, HiUser, HiPlus } from 'react-icons/hi';
+import { HiMap, HiChartBar, HiUser } from 'react-icons/hi';
 import { useSocket } from '../../context/SocketContext';
 import './Navbar.css';
 
-export default function Navbar({ onOpenReport }) {
+export default function Navbar() {
   const location = useLocation();
   const { connected } = useSocket();
 
@@ -46,13 +46,6 @@ export default function Navbar({ onOpenReport }) {
             <span className="connection-dot"></span>
             <span className="connection-label">{connected ? 'Live' : 'Offline'}</span>
           </div>
-          
-          {location.pathname === '/map' && (
-            <button className="btn btn-primary btn-sm navbar-report-btn" onClick={onOpenReport}>
-              <HiPlus />
-              Report
-            </button>
-          )}
         </div>
       </div>
     </motion.nav>
